@@ -24,10 +24,10 @@
 import 'dart:io' as io;
 
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_markdown_plus/flutter_markdown_plus.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 final bool _isLinux = !kIsWeb && io.Platform.isLinux;
 final bool _inCi = !kIsWeb && io.Platform.environment['GITHUB_ACTIONS'] == 'true';

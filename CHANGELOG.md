@@ -1,3 +1,9 @@
+## 1.0.12 (Estrelio fork)
+
+* Moved from `package:flutter/material.dart` and `package:flutter/cupertino.dart`, which Flutter 3.50 deprecates, to the standalone `material_ui` (`^1.11.1`) and `cupertino_ui` (`^1.1.7`) packages. `dart fix --apply --code=migrate_design_widgets` made the rewrite. `MarkdownStyleSheet.fromTheme` now takes `material_ui`'s `ThemeData`, and the default style sheet reads `material_ui`'s `Theme.of`, so an app built on `material_ui` gets its own theme. Before the change, `fromTheme` did not compile with that theme, and every style the app did not set fell back to Flutter's default light theme.
+* The package needs Flutter 3.47 or later (`sdk: ^3.13.0`), which `material_ui` requires. `_handleDataSchemeUri` drops the `final` parameter modifiers that Dart 3.13 rejects.
+* `test/material_ui_theme_test.dart` covers both cases in a dark `material_ui` app. Rendering is unchanged: the golden test images are identical before and after.
+
 ## 1.0.12
 
 * Added golden render regression tests for the Markdown widgets, covering text formatting, emphasis, blockquotes, lists, tables, task lists, and code blocks. They render with real fonts and run in the local `flutter test` suite; like the existing image goldens they are platform-specific, and are skipped on CI (whose Flutter `stable` channel is unpinned) to avoid flaky pixel-exact diffs when the toolchain drifts

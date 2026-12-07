@@ -1,4 +1,7 @@
 # Flutter Markdown Plus
+
+> **Estrelio fork.** This branch is upstream 1.0.12 moved to the standalone `material_ui` and `cupertino_ui` packages, for apps that no longer import Flutter's deprecated Material and Cupertino libraries. Use it from a git dependency on a tag such as `estrelio-1.0.12-v1`. See the CHANGELOG.
+
 [![pub package](https://img.shields.io/pub/v/flutter_markdown_plus.svg)](https://pub.dartlang.org/packages/flutter_markdown_plus)
 
 ## About This Package
